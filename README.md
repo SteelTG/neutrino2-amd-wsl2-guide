@@ -345,4 +345,10 @@ Double-click `start-neutrino.bat` to launch the whole stack. Two Ubuntu windows 
 |---|---|---|
 | 0.1.0 | 2026-12-27 | First working setup: GPU server, Collider, web chat, `.bat` autostart |
 
+---
+
+## Credits
+
+This guide was created with assistance from **DeepSeek** (AI assistant) during hands-on testing and troubleshooting on real hardware. All commands and results were verified on the author's machine (RX 6700 XT, Windows 11 + WSL2).
+
 
